@@ -1,0 +1,18 @@
+
+{
+  "name": "WebOS 3 Release | 3.0",
+  "short_name": "WebOS 3",
+  "description": "A premium cloud-native operating system experience.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#007AFF",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluency/240/mac-os.png",
+      "sizes": "240x240",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

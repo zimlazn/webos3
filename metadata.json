@@ -1,0 +1,9 @@
+
+{
+  "name": "WebOS 3 Release | 3.0",
+  "description": "Next generation web-based operating system with premium macOS-inspired design and expanded native app ecosystem.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
